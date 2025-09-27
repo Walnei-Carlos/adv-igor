@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/logo-igor-nogueira.png.png">
+    <title>LegalPro - Soluções Jurídicas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                  <img src="images/logo-igor-nogueira.png.png" alt="Logo Dr. Igor Nogueira" class="logo-img"> Igor Nogueira Advocacia
+                </a>
+                <ul class="nav-menu">
+                  <li><a href="#servicos">Áreas de Atuação</a></li>
+                  <li><a href="#sobre">Sobre Nós</a></li>
+                  <li><a href="#contato">Contato</a></li>
+                </ul>
+                <a href="#" id="openModalBtn" class="btn btn-primary">Agende uma Consulta</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Soluções Jurídicas Sob Medida para Suas Necessidades</h1>
+                <p>Assessoria jurídica experiente, fornecendo orientação e representação especializada em diversas áreas do direito.</p>
+            </div>
+        </section>
+
+        <section id="servicos" class="services">
+            <div class="container">
+                <h2>Áreas de Atuação</h2>
+                <p class="section-subtitle">Oferecemos uma gama abrangente de serviços jurídicos para atender às diversas necessidades de nossos clientes.</p>
+                <div class="services-grid">
+                    
+                    <div class="service-card">
+                        <i class="fas fa-user-tie service-icon"></i>
+                        <h3>Direito Trabalhista</h3>
+                        <p>Defesa dos direitos de empregados e empregadores, atuando em reclamações trabalhistas e consultoria preventiva.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <i class="fas fa-landmark service-icon"></i>
+                        <h3>Direito Previdenciário</h3>
+                        <p>Assessoria completa para aposentadorias, pensões, auxílios e outros benefícios junto ao INSS, judicial e administrativamente.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <i class="fas fa-balance-scale service-icon"></i>
+                        <h3>Direito Cível</h3>
+                        <p>Atuação em contratos, obrigações, responsabilidade civil, direito do consumidor e questões imobiliárias.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <i class="fas fa-file-signature service-icon"></i>
+                        <h3>Juizado Especial</h3>
+                        <p>Representação em causas de menor complexidade, buscando soluções rápidas e eficientes para o cidadão.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <i class="fas fa-users service-icon"></i>
+                        <h3>Direito de Família</h3>
+                        <p>Assistência especializada em casos de divórcio, guarda de filhos, pensão alimentícia e planejamento sucessório.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="about">
+            <div class="container about-container">
+                <div class="about-text">
+                    <h2>Sobre Nós</h2>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iure placeat provident fugiat sequi omnis voluptatum vero officiis, repudiandae aliquid ab quae hic quasi et dolores autem iusto corrupti sit enim.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eaque voluptatum molestias exercitationem odio consequuntur error sint autem veritatis rem accusamus est, ducimus vero magni quasi, deleniti sed adipisci atque? Voluptas.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/advogado.jpg" alt="Foto profissional do advogado">
+                </div>
+            </div>
+        </section>
+
+       <section id="contato" class="contact">
+            <div class="container">
+                <h2>Contato</h2>
+                <p class="section-subtitle">Entre em contato através dos nossos canais digitais.</p>
+                <div class="social-icons">
+                    <a href="https://wa.me/5524999999999" target="_blank" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.instagram.com/igor_nogueiraadv?igsh=dm1vdzJzYmh5eGg1" target="_blank" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/igor-nogueira2024143?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app " target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="Igornogueiraadv2024@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Entre em Contato</h2>
+            <p>Preencha o formulário abaixo para agendar sua consulta.</p>
+            <form id="contact-form" class="contact-form">
+                <input type="text" name="name" placeholder="Seu Nome" required>
+                <input type="email" name="email" placeholder="Seu Email" required>
+                <textarea name="message" rows="6" placeholder="Sua Mensagem" required></textarea>
+                <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; © 2025 - Walnei Carlos - Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Serviço</a>
+            </div>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
